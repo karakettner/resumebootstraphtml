@@ -1,0 +1,68 @@
+body {
+  background-color: #add8e6;
+  font-family: Arial, sans-serif;
+  color: deeppink;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  height: auto;
+  max-height: 500px;
+  background-image: url('duckpond.webp');
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: contain;
+  opacity: 0.4;
+  z-index: -1;
+}
+
+.container {
+  color: deeppink;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: Papyrus, fantasy;
+  color: mediumpurple;
+}
+
+p {
+  color: deeppink !important;
+}
+
+p.text-muted,
+.container .text-muted {
+  color: deeppink !important;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.list-group-item {
+  color: deeppink;
+  background-color: transparent;
+  border: none;
+  background-image: url('duck.png');
+  background-repeat: no-repeat;
+  background-position: 0 50%;
+  padding-left: 35px;
+}
+
+a, a:visited {
+  color: lightgreen;
+  text-decoration: none;
+}
+
+a:hover, a:active {
+  color: darkgreen;
+  text-decoration: underline;
+}
